@@ -35,3 +35,4 @@ I ran the whole file and checked the terminal output. The count printed 4, the p
 ## What I Changed After Testing
 
 My first version of `remove` used `["Orhan"]`, but the list contains `["Orhan", ["Pazarlama"]]`. `remove()` looks for the exact same element, so Python raised a `ValueError`. I changed it to the full student list. I also first wrote `append[...]` and `.sorted()` as if they were different kinds of calls, then fixed them to `append([...])` and `sorted(list)`. My "Başkan" student first had no branch list, so I changed it to `["Başkan", ["Yazılım"]]` to keep the same format as the other students.
+```
