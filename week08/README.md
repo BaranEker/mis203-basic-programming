@@ -11,4 +11,4 @@
 | 3 | Order 7 x F01 (Cheesecake) when stock is 6 | `Not enough stock. Available: 6`, then `done` prints `Order cancelled (no items).` |
 
 **Why three files?**
-`cafe.py` has the classes (MenuItem and Order) and the rules like stock and discount. `storage.py` only reads and writes the text files, and `main.py` only handles the menu and user input. It is better than one long file because each file has one job, so it is easier to find a bug or change a rule (for example the discount limit) in one place.
+`cafe.py` has 
