@@ -2,12 +2,6 @@
 
 **AI Tool Used:** Claude (Anthropic)
 
-**Prompt Used:**
-> <BURAYA KENDİ YAZDIĞIN ANA PROMPT'U YAPIŞTIR. Ödev metnini Claude'a verip "bunu acil yapacağız" demiştin; gerçekten ne yazdıysan onu koy.>
-
-**What did you change?**
-I checked the program against the assignment text and tested it myself. I changed <BURAYA GERÇEKTEN DEĞİŞTİRDİĞİN ŞEYİ YAZ, örn. receipt/__str__ formatını örnek çıktıya göre düzelttim>.
-
 **Tests:**
 
 | # | Input | Result |
